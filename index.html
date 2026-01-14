@@ -1,0 +1,170 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PNW Scout Trail Gear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@300;500;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="scanlines"></div>
+  <div class="ambient-glow"></div>
+  <header class="hero" id="top">
+    <nav class="nav">
+      <div class="logo">
+        <svg viewBox="0 0 120 40" aria-hidden="true">
+          <defs>
+            <linearGradient id="logo-glow" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#b7ff6b" />
+              <stop offset="1" stop-color="#37f3ff" />
+            </linearGradient>
+          </defs>
+          <path d="M4 30 L18 10 L32 30 L46 10 L60 30" stroke="url(#logo-glow)" stroke-width="3" fill="none" />
+          <circle cx="90" cy="20" r="12" stroke="url(#logo-glow)" stroke-width="3" fill="none" />
+          <path d="M84 20 L96 20" stroke="url(#logo-glow)" stroke-width="3" />
+        </svg>
+        <span>PNW Scout Trail Gear</span>
+      </div>
+      <div class="nav-links">
+        <a href="#lore">Lore</a>
+        <a href="#gear">Gear</a>
+        <a href="#contact">Signal</a>
+      </div>
+    </nav>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="tag">Portland Cyber-Frontier Division</p>
+        <h1>Trail-ready tech for a neon-soaked Pacific Northwest.</h1>
+        <p class="lede">
+          When Portland flipped the grid and became a cyberpunk enclave, the trails lit up with
+          drone beacons, synth rain, and rogue signal storms. We build gear for scouts who move
+          fast, hike silent, and map the glowing forest edge.
+        </p>
+        <div class="hero-actions">
+          <button class="cta">Request a Scout Pack</button>
+          <button class="ghost">Read the field notes</button>
+        </div>
+        <div class="stats">
+          <div>
+            <strong>84%</strong>
+            <span>reclaimed materials</span>
+          </div>
+          <div>
+            <strong>13k</strong>
+            <span>forest nodes mapped</span>
+          </div>
+          <div>
+            <strong>47</strong>
+            <span>rainproof mods</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="holo-card">
+          <p>LIVE FEED</p>
+          <h3>Willamette Ridge</h3>
+          <span>Signal: stable</span>
+          <div class="pulse"></div>
+        </div>
+        <div class="orbit">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="grid"></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="lore" class="section lore reveal">
+      <div class="section-title">
+        <p>LORE / ABOUT US</p>
+        <h2>When Portland went neon, we stayed on the trails.</h2>
+      </div>
+      <div class="lore-grid">
+        <div class="lore-card reveal-item">
+          <h3>Skyline shifts</h3>
+          <p>
+            The old skyline is now a lattice of antennae and vertical farms. Moss clings to
+            chrome towers, and the fog carries data packets from the river.
+          </p>
+        </div>
+        <div class="lore-card reveal-item">
+          <h3>Rain becomes code</h3>
+          <p>
+            Storm systems are mapped like circuits. Our scouts read the drizzle and reroute
+            hikers through bioluminescent underpasses.
+          </p>
+        </div>
+        <div class="lore-card reveal-item">
+          <h3>We build for the edge</h3>
+          <p>
+            PNW Scout Trail Gear is a collective of makers, climbers, and signal cartographers.
+            We craft modular packs and smart textiles for the frontier.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gear" class="section gear reveal">
+      <div class="section-title">
+        <p>PRODUCT HIGHLIGHTS</p>
+        <h2>Trail gear tuned for synth rain and signal storms.</h2>
+      </div>
+      <div class="gear-grid">
+        <article class="gear-card reveal-item">
+          <h3>RidgeRunner Pack</h3>
+          <p>Adaptive storage, magnetic seals, and an embedded beacon mesh.</p>
+          <span>Holo-grade shell</span>
+        </article>
+        <article class="gear-card reveal-item">
+          <h3>EchoWeave Jacket</h3>
+          <p>Thermo-reactive layers with a rain-channelling spine module.</p>
+          <span>Storm-shed lining</span>
+        </article>
+        <article class="gear-card reveal-item">
+          <h3>Ghostlight Boots</h3>
+          <p>Quiet tread tech, anti-slip moss traction, and pulse-sync LEDs.</p>
+          <span>Night-run certified</span>
+        </article>
+        <article class="gear-card reveal-item">
+          <h3>Signal Compass</h3>
+          <p>Augmented nav with offline trail lore and drone reroute alerts.</p>
+          <span>Encrypted mapping</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section signal reveal">
+      <div class="section-title">
+        <p>SCOUT SIGNAL</p>
+        <h2>Tap into the network.</h2>
+      </div>
+      <div class="signal-panel reveal-item">
+        <p>
+          Join the Scout channel for drop alerts, trail recon, and Portland grid updates.
+          We send minimal noise, maximum utility.
+        </p>
+        <form class="signal-form">
+          <input type="email" placeholder="name@trailmesh.net" aria-label="email" />
+          <button type="submit">Connect</button>
+        </form>
+        <small>No spam. We only broadcast when the forest glows.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>PNW Scout Trail Gear - Portland Neon Belt, Sector 8</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
